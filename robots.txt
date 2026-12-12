@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /auth.html
+Disallow: /34516.html
+Disallow: /64523.html
+Disallow: /firestore.rules
